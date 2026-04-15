@@ -1,0 +1,27 @@
+/vendor/
+/node_modules/
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/bootstrap/cache/
+
+# Environment
+.env
+.env.backup
+.env.production
+
+# Composer
+composer.phar
+
+# IDE & Tools
+.phpunit.result.cache
+.phpactor.json
+auth.json
+npm-debug.log
+yarn-error.log
+
+# Database
+*.sqlite
+*.sqlite-journal
